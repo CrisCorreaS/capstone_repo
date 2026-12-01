@@ -42,6 +42,14 @@ The self-contained Quarto report demonstrates one result of the workflow: **How 
 
 *Preview of the Quarto report with the default configuration.*
 
+## Known limitation in the clinical data mapping
+
+The clinical joins in `notebooks/02_metrics.ipynb` contain an inherited participant-mapping error identified during peer review ([issue #30](https://github.com/CrisCorreaS/capstone_repo/issues/30)). It affects `results/tables/final_dataset.csv`, `results/tables/group_comparison.csv` and the notebook's clinical-group summaries and plots. These outputs should not be used for clinical interpretation until the mapping is corrected.
+
+The Quarto report deliberately focuses on data quality and participant retention. Its retention counts and raw-record figure are unaffected by this mapping error.
+
+This version preserves the inherited analytical implementation. The mapping correction, additional checks and regeneration of the affected outputs remain tracked in issue #30.
+
 ## Tasks and configuration
 
 Run individual tasks as `pixi run --locked <task>` from the repository root:
